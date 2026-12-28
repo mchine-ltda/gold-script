@@ -1,4 +1,4 @@
-# A worked example
+# A worked example: the lesson
 
 Asked for: `/gold-script café menus are too long, 60 seconds`
 
@@ -51,3 +51,31 @@ Asked for: `/gold-script brushing your dog between grooming visits, 30 seconds`
 > First one's easy. It's the drawer.
 
 Hook, caught, useful bit, jab, ask. The drawer comes back at the end, and there was no room for a twist, so there isn't one.
+
+# A worked example: telling a friend
+
+Asked for: `/gold-script your phone can copy text from photos, 45 seconds`
+
+**The one thing:** point the camera at words and you can use them. **The silly detail:** the torch. **The catch:** handwriting.
+
+| Beat | Line | What it does |
+|---|---|---|
+| A. News | Your phone can read now. Point the camera at some words and you can copy them like a message. | The whole thing, straight away. |
+| B. Tease | And you're still typing the wifi password off the back of the router, upside down, with a torch in your mouth. | That's me. Plants the torch. |
+| D. How it works | Because look, you take the photo, you hold your finger on the text, and you paste it wherever you need it. | Three steps, one normal sentence. |
+| E. Interesting part | And it knows what it's looking at, so a phone number on a poster, you tap it and it calls. A menu in another language, it can translate, so you can stop ordering by pointing. | What surprised you, then a joke on the tail of something useful. |
+| G. One catch | Just don't trust it with handwriting. Your doctor's secrets are safe. | A real limit, told as a joke. |
+| H. Ask | If you want it, comment SCAN and I'll show you how. | One flowing sentence. |
+| I. It comes back | You can take the torch out now. | The silly detail, once. |
+
+To check before posting: which phones and languages do this, and the how-to has to exist.
+
+**The same idea, done wrong:**
+
+> Your router. It's a cave. You go in. Alone. Upside down. No light.
+>
+> What does an explorer need? A map. A torch. A friend.
+>
+> Your phone is that friend.
+
+Every line is short, the cave has eaten the video, and nobody knows what the phone does.

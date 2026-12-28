@@ -94,7 +94,8 @@ Lines you wrote or approved stay exactly as they are. It only changes what you p
 
 - **It starts with the viewer,** and a mistake they recognise.
 - **It opens the next question before closing the last one.**
-- **One small story** runs through the script, so nothing needs "first, second, third".
+- **It picks a shape first.** A mistake gets one small story. A tool or news gets told like you'd tell a friend, with at least half the words on what it does.
+- **It talks in whole sentences,** and keeps the short ones for punchlines.
 - **Jokes work by ear,** and one of them comes back at the end.
 - **It reads the script as a stranger** and replaces the line where people would leave.
 - **It doesn't invent** results, clients or statistics.
