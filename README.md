@@ -27,7 +27,7 @@
 /gold-script brushing your dog between grooming visits, 30 seconds
 ```
 
-> Why does your dog leave the groomer like a celebrity... and a week later he's a doormat?
+> Why does your dog leave the groomer like a celebrity, and a week later he's a doormat?
 >
 > I know what happened. You bought the brush. And the brush lives in a drawer.
 >
@@ -95,7 +95,8 @@ Lines you wrote or approved stay exactly as they are. It only changes what you p
 - **It starts with the viewer,** and a mistake they recognise.
 - **It opens the next question before closing the last one.**
 - **It picks a shape first.** A mistake gets one small story. A tool or news gets told like you'd tell a friend, with at least half the words on what it does.
-- **It talks in whole sentences,** and keeps the short ones for punchlines.
+- **It writes one flowing thought,** not a list of lines, with short sentences kept for punchlines and one real pause.
+- **It knows when it's selling to a business,** and talks about their money before your product.
 - **Jokes work by ear,** and one of them comes back at the end.
 - **It reads the script as a stranger** and replaces the line where people would leave.
 - **It doesn't invent** results, clients or statistics.
@@ -105,7 +106,7 @@ No script can promise views. This one tries not to waste the ones you get.
 ## Good to know
 
 - It writes scripts. It doesn't make the voice or the video. For a video, see [One Shot](https://github.com/mchine-ltda/claude-one-shot).
-- Lengths assume about 2.6 spoken words a second, measured on two of our own reels in English. Your voice may be faster or slower, so read it aloud once.
+- Lengths assume about 3.3 spoken words a second for a flowing voice and 2.6 for a calm one, measured on our own reels in English. Yours may differ, so read it aloud once.
 - Check the facts before you post. It lists the ones it isn't sure about.
 
 ## Licence

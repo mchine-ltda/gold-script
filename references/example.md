@@ -6,7 +6,7 @@ Asked for: `/gold-script café menus are too long, 60 seconds`
 
 | Beat | Line | What it does |
 |---|---|---|
-| A. Hook | Why does the tiny café with six things on the menu have a queue... and yours has forty things and an empty table by the window? | Opens: why? Two places you can see. |
+| A. Hook | Why does the tiny café with six things on the menu have a queue, and yours has forty things and an empty table by the window? | Opens: why? Two places you can see. |
 | B. Caught | I've seen your menu. It has a burger. It has sushi. It has a section called "other". | That's me. |
 | C. Laugh | You did it to be nice. | Takes the viewer's side. |
 | | But when you offer everything, nobody knows what you're good at. | Answers the hook. |
@@ -32,11 +32,21 @@ To check before posting: the one-page menu check has to exist.
 | This will transform your business! | An advert. | "Anyway. I made a one-page menu check." |
 | Can you guess which food you remember? It's the bun! | Explains the joke. | "You're only hungry for one." |
 
+# Chopped, then flowing
+
+The same idea twice. Only the second sounds like somebody talking.
+
+> **Chopped:** Every web developer is biased by their own work. So sometimes you launch a website you think is great. But your users? Maybe not. You know where everything is. They don't.
+
+> **Flowing:** You can't really test your own website, because you built it, so you know the menu is hiding behind the logo and you think that's obvious, and meanwhile your grandma's been tapping a picture for four minutes because it looked like a button.
+
+What changed: five full stops became one, "because", "so" and "and meanwhile" carry you across, and the point is now a person you can see.
+
 # The same rules at 30 seconds
 
 Asked for: `/gold-script brushing your dog between grooming visits, 30 seconds`
 
-> Why does your dog leave the groomer like a celebrity... and a week later he's a doormat?
+> Why does your dog leave the groomer like a celebrity, and a week later he's a doormat?
 >
 > I know what happened. You bought the brush. And the brush lives in a drawer.
 >
